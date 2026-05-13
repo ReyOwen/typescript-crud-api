@@ -1,0 +1,10 @@
+{
+    "database": {
+        "host": "localhost",
+        "port": 3307,
+        "user": "root",
+        "password": "",
+        "database": "typescript_crud_db"
+    },
+    "secret": "THIS IS A SECRET KEY"
+}
